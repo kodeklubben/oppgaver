@@ -16,7 +16,7 @@ Målet med oppgaven er å lage et interaktivt bilde fylt med dinosaurer, andre f
 Når dere er ferdige, kan dere vise frem prosjektet til de andre elevene i klasserommet, og lære masse nytt om livet på jorda for millioner av år siden.
 
 Følg denne lenken for å remikse prosjektet med figurene på bildet:
-**[lenkebeskrivelse](https://scratch.mit.edu/projects/1444866251)**
+**[Scratch](https://scratch.mit.edu/projects/1444866251)**
 
 **[lenkebeskrivelse](https://snl.no/dinosaurer)** - **Forslag til hvor elevene kan hente fakta til denne oppgaven.**
 
