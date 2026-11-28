@@ -4,10 +4,9 @@ author: Nora Jeanett Tønnessen
 language: nb
 ---
 
-
 # Simulering av økosystem med rovdyr og byttedyr  {.intro}
 
-![Bildebeskrivelse](./hare-1.png)
+![Rev jager hare](./hare-1.png)
 
 I naturen lever rovdyr og byttedyr sammen i økosystemer der de er avhengige av hverandre. Rovdyr trenger byttedyr for å få mat, mens antallet rovdyr påvirker hvor mange byttedyr som overlever. 
 Men hva skjer hvis det plutselig blir for mange rovdyr? Eller hvis det blir så få byttedyr at rovdyrene ikke får nok mat? 
@@ -24,9 +23,7 @@ I denne oppgaven skal vi bruke Python til å simulere et økosystem med rever og
 - antall rever ved simuleringens start
 - antall kaniner ved simuleringens start
 
-**Du trenger** En python-editor som har Matplotlib. eksempel: [lenkebeskrivelse](https://colab.research.google.com/)
-
-
+**Du trenger** En python-editor som har Matplotlib. For eksempel [Google Colab](https://colab.research.google.com/).
 
 # Bakgrunn {.activity}
 
@@ -34,16 +31,16 @@ Antallet dyr av en art i et område kaller vi en bestand. Mange kaniner gir reve
 
 Vi lager en matematisk modell, en forenklet utgave av virkeligheten. Den har fire faktorer:
 
-- a = 0.10: kaninene får 10 % flere unger hver uke
-- b = 0.005: hvor stor andel av kaninene hver rev spiser per uke
-- c = 0.04: hvor mange rever som dør per rev hver uke
-- d = 0.0004: hvor mye tilgangen på kaniner bidrar til at revebestanden vokser
+- `a = 0.10`: kaninene får 10 % flere unger hver uke
+- `b = 0.005`: hvor stor andel av kaninene hver rev spiser per uke
+- `c = 0.04`: hvor mange rever som dør per rev hver uke
+- `d = 0.0004`: hvor mye tilgangen på kaniner bidrar til at revebestanden vokser
 
 Vi starter med 100 kaniner og 15 rever. Tallene er eksempelverdier i en forenklet modell, og er ikke målt på ekte rever og kaniner.
 
 # Steg 1: Importer Matplotlib {.activity}
 
-Et bibliotek er en samling ferdigskrevet kode du kan bruke. Matplotlib lager grafer. Vi gir det kortnavnet plt, så vi slipper å skrive hele navnet hver gang.
+Et bibliotek er en samling ferdigskrevet kode du kan bruke. Matplotlib lager grafer. Vi gir det kortnavnet `plt`, så vi slipper å skrive hele navnet hver gang.
 
 Skriv dette øverst i programmet: 
 
@@ -55,25 +52,24 @@ import matplotlib.pyplot as plt
 
 - [ ] Jeg kan kjøre programmet uten feilmelding
 
-`Går det galt? ` Får du ModuleNotFoundError, har ikke editoren din Matplotlib. Spør læreren.
+`Går det galt? ` Får du `ModuleNotFoundError`, har ikke editoren din Matplotlib. Spør læreren.
 
 ## Tips i kodeditoren{.tip}
 
-Trykk på play ved siden av koden du har skrevet for at den skal kjøre.  Skal se slik ut når første steg er ferdig: 
-![Bildebeskrivelse](./oko-6.png)
+Trykk på play-knappen ved siden av koden du har skrevet for at den skal kjøre.  Skal se slik ut når første steg er ferdig: 
+![Playknapp](./oko-6.png)
 
 Når du får en grønn check på venstre side som vist på bilde, er du klar for neste steg. 
-![Bildebeskrivelse](./okosystem-1.png)
+![Første kodeblokk](./okosystem-1.png)
 
-For å legge til en nye kode-blokk, så må du hovre over med musen på midten og så trykke +code: 
-![Bildebeskrivelse](./oko-5.png)
-
+For å legge til en nye kode-blokk, så må du peke med musen på midten og så trykke **+ Code**: 
+![Ny kodeblokk](./oko-5.png)
 
 # Steg 2: Lag variabler  {.activity}
 
-Hver faktor i modellen blir en variabel. Vi trenger også antall rever og kaniner ved satrt. 
+Hver faktor i modellen blir en variabel. Vi trenger også antall rever og kaniner ved start. 
 
-Legg til disse linjene under import-linjen i et nytt kode felt. 
+Legg til disse linjene under `import`-linjen i et nytt kode felt. 
 
 ```python
 a = 0.10
@@ -87,14 +83,15 @@ kaniner = 100
 
 ## Sjekkliste {.check}
 
-- [ ] Hva betyr a = 0.10? Tips: hva skjer med kaninene hvis ingen blir spist?
-
+- [ ] Hva betyr `a = 0.10`? Tips: hva skjer med kaninene hvis ingen blir spist?
 
 ## I kodeeditor  {.tip}
+
 Skal se slik ut når du er ferdig med steg 2: 
-![Bildebeskrivelse](./oko-2.png)
+![Andre kodeblokk](./oko-2.png)
 
 # Steg 3: Lag lister {.activity}
+
 Vi vil lagre antall dyr for hver eneste uke, slik at vi kan tegne en graf. Det gjør vi med lister. En liste kan holde mange tall, ikke bare ett.
 
 Legg til disse to linjene under variablene:
@@ -107,7 +104,8 @@ kaninliste = []
 Listene er tomme nå. Vi fyller dem underveis i simuleringen.
 
 # Steg 4: Lag en løkke {.activity}
-Vi simulerer 200 uker, nesten fire år. for t in range(200) gjentar koden under 200 ganger. Hver runde er én uke. append() legger et nytt tall på slutten av en liste.
+
+Vi simulerer 200 uker, nesten fire år. `for t in range(200)` gjentar koden under 200 ganger. Hver runde er én uke. `append()` legger et nytt tall på slutten av en liste.
 
 Legg til dette under listene i nytt kode felt. Trykk Tab foran linjene under for-linja:
 
@@ -117,39 +115,45 @@ for t in range(200):
     reveliste.append(rever)
 ```
 
-
 ## Sjekk selv:  {.check}
+
 - [ ] De to linjene under står like langt inn
 - [ ] Programmet kjører uten feilmeldinger
 
 ## HUSK: For de neste oppgavene {.tip}
-For hver gang du legger til noe i løkken du lagde i steg 4, må dere trykke på play-kanppen på venstre side av kodefeltet.
 
-# Steg 5: Regn ut kaninene  for neste uke {.activity}
+For hver gang du legger til noe i løkken du lagde i steg 4, må du trykke på play-kanppen på venstre side av kodefeltet.
+
+# Steg 5: Regn ut kaninene for neste uke {.activity}
+
 To ting påvirker kaninene. Nye kaniner blir født, og noen blir spist.
-- a * kaniner er nye kaniner. 100 kaniner × 0.10 gir 10 nye.
-- b * kaniner * rever er kaniner som blir spist. Flere rever gir flere spist.
+
+- `a * kaniner` er nye kaniner. 100 kaniner × 0.10 gir 10 nye.
+- `b * kaniner * rever` er kaniner som blir spist. Flere rever gjør at flere kaniner blir spist.
 
 Legg til denne linjen nederst i løkka, nå i **SAMME** kode felt, med samme innrykk som linjene over:
 
 ```python
-	kaniner_neste = kaniner + (a * kaniner) - (b * kaniner * rever)
+    kaniner_neste = kaniner + (a * kaniner) - (b * kaniner * rever)
 ```
 ## Test selv  {.check}
+
 - [ ] Regn ut for hånd med 100 kaniner og 15 rever. Tips: 100 + 10 minus kaninene som blir spist.
 
 Se fasit nederst i oppgaven. 
 
 # Steg 6: Regn ut revene for neste uke {.activity}
-Også her er det to ting. Rever dør, og god tilgang på kaniner gjør at det blir flere rever.
-- c * rever er revene som dør.
-- d * kaniner * rever er veksten, som avhenger av både rever og kaniner.
-  
-Legg til en linje under kaninutregningen, i løkka. Lag selv variabelen rever_neste.
 
-`Tips`: Start med antall rever du har, trekk fra de som dør, og legg til veksten.
+Også her er det to ting. Rever dør, og god tilgang på kaniner gjør at det blir flere rever.
+- `c * rever` er revene som dør.
+- `d * kaniner * rever` er veksten, som avhenger av både rever og kaniner.
+  
+Legg til en linje under kaninutregningen, i løkka. Lag selv variabelen `rever_neste`.
+
+**Tips:** Start med antall rever du har, trekk fra de som dør, og legg til veksten.
 
 # Steg 7: Oppdater bestandene {.activity}
+
 Før løkka går en ny runde, må kaniner og rever få de nye tallene. Vi regner ut begge før vi oppdaterer, slik at de to utregningene bygger på samme uke.
 
 Legg til disse to linjene nederst i løkka:
@@ -158,6 +162,7 @@ Legg til disse to linjene nederst i løkka:
 kaniner = kaniner_neste
 rever = rever_neste
 ```
+
 Hele løkka skal nå se slik ut :
 
 ```python
@@ -168,18 +173,18 @@ for t in range(200):
     rever_neste = rever - (c * rever) + (d * kaniner * rever)
 	kaniner = kaniner_neste
 	rever = rever_neste
-
 ```
 
-
 ## Sjekk selv: {.check}
+
 - [ ] Alle linjene i løkka står like langt inn
 - [ ] Hver liste får 200 tall når løkka er ferdig
 
 # Steg 8: Lag en graf  {.activity}
-Nå tegner vi grafen. Dette skal stå utenfor løkka, helt nederst uten innrykk. Vi vil bare tegne grafen én gang, etter at alle utregningene er ferdige.
 
-Legg til nederst i programmet i en ny kode blokk, uten innrykk:
+Nå tegner vi grafen. Dette skal stå utenfor løkka, gjerne i en ny kodeblokk uten innrykk. Vi vil bare tegne grafen én gang, etter at alle utregningene er ferdige.
+
+Legg til nederst i programmet i en ny kodeblokk, uten innrykk:
 
 ```python
 plt.figure(figsize=(10, 5))
@@ -189,22 +194,23 @@ plt.show()
 ```
 
 ## Test selv: {.check}
+
 - [ ] Kjør programmet. Jeg ser to linjer, en blå og en rød
 - [ ] Bytt farge på revelinja og kjør igjen
 - [ ] Hvordan utvikler kaninene og revene seg? Hva skjer med revene når kaninene blir færre?
 
-
 # Steg 9: Gjør grafen lettere å lese  {.activity}
+
 Andre må kunne forstå grafen din. Legg til navn på linjene, en overskrift og aksetitler.
 
-Bytt ut de to plt.plot-linjene med disse:
+Bytt ut de to `plt.plot`-linjene med disse:
 
 ```python
 plt.plot(kaninliste, color='blue', label='Kaniner')
 plt.plot(reveliste, color='red', label='Rever')
 ```
 
-Legg til disse linjene rett over plt.show():
+Legg til disse linjene rett over `plt.show()`:
 
 ```python
 plt.title('Utvikling i reve- og kaninbestanden')
@@ -215,51 +221,46 @@ plt.grid()
 ```
 
 ## Sjekk selv:  {.check}
+
 - [ ] Grafen har overskrift og tekst på begge aksene
 - [ ] Jeg ser en forklaring på hva blå og rød linje betyr
 
-
 ## Eksperimenter {.challenge}
-**Endre bare én ting om gangen. Gjett hva som skjer før du kjører. Sett tallene tilbake til de opprinnelige mellom hvert forsøk.**
 
-**1.  En god vår for kaninene
-Kaninene får mye mat og flere unger. Bytt ut a = 0.10 med a = 0.15.**
+**Endre bare én ting om gangen.** Gjett hva som skjer før du kjører. Sett tallene tilbake til de opprinnelige mellom hvert forsøk.
+
+1. **En god vår for kaninene** Kaninene får mye mat og flere unger. Bytt ut `a = 0.10` med `a = 0.15`.
 
 Test selv:
 - [ ] Hva skjer med kaninene? Hva skjer med revene etterpå?
  
-**2. Flere rever i området --> 
-Bytt ut rever = 15 med rever = 30.**
-
+2. **Flere rever i området** Bytt ut `rever = 15` med `rever = 30`.
 
 Test selv:
 - [ ] Hva skjer med kaninene? Er det alltid bra for revene å være mange?
  
-**3. Sykdom rammer revene
-Bytt ut c = 0.04 med c = 0.08.**
+3. **Sykdom rammer revene** Bytt ut `c = 0.04` med `c = 0.08`.
 
 Test selv:
 - [ ] Hvordan påvirker det begge bestandene?
  
-**4. Finn balansen
-Klarer du å finne tall der begge bestandene holder seg stabile hele tiden? Du kan endre startverdiene og a, b, c og d.**
+4. **Finn balansen** Klarer du å finne tall der begge bestandene holder seg stabile hele tiden? Du kan endre startverdiene og `a`, `b`, `c` og `d`.
 
 Test selv:
 - [ ] Jeg fant en balanse, og skrev ned tallene mine
  
-`Hint:` Les bare hvis du står fast. Prøv rever = 20 og kaniner = 100.
+**Hint:** Les bare hvis du står fast. Prøv `rever = 20` og `kaniner = 100`.
 
-**5. Hva mangler i modellen?
-Virkeligheten er mer komplisert enn modellen vår. Tenk over hvordan disse kunne påvirket økosystemet:**
+5. **Hva mangler i modellen?** Virkeligheten er mer komplisert enn modellen vår. Tenk over hvordan disse kunne påvirket økosystemet:**
 - Hvor mye mat kaninene har
 - Årstider og temperatur
 - Sykdommer
 - Andre rovdyr og byttedyr
 - Menneskelig aktivitet
 
- `Hvordan kunne du tatt hensyn til noen av disse i programmet ditt?`
+Hvordan kunne du tatt hensyn til noen av disse i programmet ditt?
 
-# Fasit: REVE UTREGNING {.intro}
+# Fasit: Reveutregning {.intro}
 
 ```python
 rever_neste = rever - (c * rever) + (d * kaniner * rever)
@@ -268,7 +269,7 @@ rever_neste = rever - (c * rever) + (d * kaniner * rever)
 ## Ikke gå lengre ned hvis du ikke vil ha fasit på hele oppgaven!{.tip}
 
 
-# Fasit: HELE KODEN  {.intro}
+# Fasit: Hele koden  {.intro}
 
 ```python
 import matplotlib.pyplot as plt
@@ -295,8 +296,8 @@ for t in range(200):
     kaniner_neste = kaniner + (a * kaniner) - (b * kaniner * rever)
     rever_neste = rever - (c * rever) + (d * kaniner * rever)
  
-	kaniner = kaniner_neste
-	rever = rever_neste
+    kaniner = kaniner_neste
+    rever = rever_neste
  
 # Lag grafen
 plt.figure(figsize=(10, 5))
@@ -308,22 +309,12 @@ plt.ylabel('Bestandsstørrelse')
 plt.legend()
 plt.grid()
 plt.show()
-
-
 ```
 
 ## Går noe galt?  {.tip}
 
-- ModuleNotFoundError: editoren har ikke Matplotlib. Spør læreren.
-- IndentationError: linjene i løkka må stå like langt inn. Trykk Tab foran hver av dem.
-- NameError: en variabel er brukt før den er laget. Sjekk at variablene står over løkka.
-- Ingen graf: sjekk at plt.show() står nederst, uten innrykk.
+- `ModuleNotFoundError`: editoren har ikke Matplotlib. Spør læreren.
+- `IndentationError`: linjene i løkka må stå like langt inn. Trykk Tab foran hver av dem.
+- `NameError`: en variabel er brukt før den er laget. Sjekk at variablene står over løkka og er skrevet likt alle steder.
+- Ingen graf: sjekk at `plt.show()` står nederst, uten innrykk.
 - Grafen er helt flat eller rar: sjekk at tallene i variablene er som i oppgaven.
-
-## Lagre spillet {.save}
-
-Vi har laget...
-
-Husk å lagre spillet/programmet ditt. Når du er ferdig kan du klikke på "Legg
-ut"-knappen. Da vil det bli lagt ut på Scratch-hjemmesiden din slik at du enkelt
-kan dele det med familien og vennene dine.
