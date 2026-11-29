@@ -37,7 +37,7 @@ Gjennom millioner av år har rovdyrene og byttedyrene utviklet egenskaper som hj
 
 Vi har laget et prosjekt dere skal remikse for å lage spillet. Prosjektet inneholder bakgrunnen og figurene i spillet. 
 
-**[lenkebeskrivelse](https://scratch.mit.edu/projects/1444858581/)**
+Trykk på lenken her for å komme inn på nettsiden **[Scratch](https://scratch.mit.edu)**
 
 
 # Steg 2: Få haren til å løpe  {.activity}
@@ -68,11 +68,11 @@ Vi starter med å opprette en `variabel`{.blockcontrol} som skal hete `hoppfart`
 
 ![Bildebeskrivelse](./hare-4.png)
 
-For at tyngdekraften skal kunne styre haren gjennom hele spillet, henter vi ut styringsblokken `gjenta for alltid`{.blockcontrol}og legger den under variabelen vår. Deretter henter vi bevegelsesblokken `endre y med ()`{.blockmotion}, som skal hjelpe oss med å få haren vår til å bevege seg oppover og nedover.  I stedet for å skrive et spesifikt tall inn i blokken, henter vi variabelen `hoppfart`{.blockcontrol}. Denne legges inni den hvite boblen.
+For at tyngdekraften skal kunne styre haren gjennom hele spillet, henter vi ut styringsblokken `gjenta for alltid`{.blockcontrol} og legger den under variabelen vår. Deretter henter vi bevegelsesblokken `endre y med ()`{.blockmotion}, som skal hjelpe oss med å få haren vår til å bevege seg oppover og nedover.  I stedet for å skrive et spesifikt tall inn i blokken, henter vi variabelen `hoppfart`{.blockcontrol}. Denne legges inni den hvite boblen.
 
 ![Bildebeskrivelse](./hare-5.png)
 
-For at vi skal kunne simulere tyngdekraften, må hoppfarten gradvis reduseres. Derfor finner vi frem variabelblokken `endre hoppfart`{.blockcontrol} med -1 og legger den inni `gjenta for alltid`{.blockevents}-blokken. Hver gang koden inni blokken gjentar seg, vil verdien i `variabelen hoppfart`{.blockcontrol}{.blockcontrol} reduseres med 1. F.eks hvis haren har en hoppfart på 5, vil verdien gradvis dale nedover. 
+For at vi skal kunne simulere tyngdekraften, må hoppfarten gradvis reduseres. Derfor finner vi frem variabelblokken `endre hoppfart`{.blockcontrol} med -1 og legger den inni `gjenta for alltid`{.blockevents}-blokken. Hver gang koden inni blokken gjentar seg, vil verdien i `variabelen hoppfart`{.blockcontrol} reduseres med 1. F.eks hvis haren har en hoppfart på 5, vil verdien gradvis dale nedover. 
 
 ![Bildebeskrivelse](./hare-6.png)
 
@@ -88,6 +88,7 @@ For at haren skal lande på bakken, må koden hele tiden sjekke om harens y-posi
 For at blokken skal faktisk kunne sammenligne informasjonen, trenger vi en `operatorblokk`{.blockoperators}. Den vi skal bruke skal sjekke om `y-verdien er større enn -130`{.blockoperators}. 
 
 Koden vår ser nå slik ut:
+
 ![Bildebeskrivelse](./hare-7.png)
 
 Det vi har kodet nå, heter et vilkår. Når koden vår kjøres, sjekker programmet hele tiden om haren havner under bakkenivå (y-verdien -130). Hvis dette stemmer, vil vi at haren skal flytte seg tilbake til bakkenivå. Det gjør vi ved å sette inn bevegelsesblokken `sett y til -130.`{.blockmotion} 
