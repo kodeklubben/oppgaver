@@ -57,12 +57,15 @@ import matplotlib.pyplot as plt
 ## Tips i kodeditoren{.tip}
 
 Trykk på play-knappen ved siden av koden du har skrevet for at den skal kjøre.  Skal se slik ut når første steg er ferdig: 
+
 ![Playknapp](./oko-6.png)
 
 Når du får en grønn check på venstre side som vist på bilde, er du klar for neste steg. 
+
 ![Første kodeblokk](./okosystem-1.png)
 
 For å legge til en nye kode-blokk, så må du peke med musen på midten og så trykke **+ Code**: 
+
 ![Ny kodeblokk](./oko-5.png)
 
 # Steg 2: Lag variabler  {.activity}
@@ -88,6 +91,7 @@ kaniner = 100
 ## I kodeeditor  {.tip}
 
 Skal se slik ut når du er ferdig med steg 2: 
+
 ![Andre kodeblokk](./oko-2.png)
 
 # Steg 3: Lag lister {.activity}
