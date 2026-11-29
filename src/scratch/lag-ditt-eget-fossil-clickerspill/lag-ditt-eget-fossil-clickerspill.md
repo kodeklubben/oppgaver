@@ -138,8 +138,11 @@ For å markere at vi har funnet fossilet er det morsomt hvis det kommer en liten
 - [ ] Vi finner `lydblokkene`{.blocksound} i menyen, og velger en `lyd`{.blocksound} som spilles av når jordhaugen `skjules`{.blocklooks}:
       
 ![Bildebeskrivelse](./lyd.png)
+
 For å velge lyd, trykker vi oppe til venstre over menyen:
+
 ![Bildebeskrivelse](./lydbibliotek.png)
+
 Her velger vi lyden “`Win`{.blocksound}”
 
 # Steg 10: Kopier koden over til de andre jordhaugene og grav frem de fire andre fossilene! {.activity}
