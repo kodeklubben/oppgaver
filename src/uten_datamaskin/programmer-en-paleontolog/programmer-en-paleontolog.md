@@ -26,6 +26,8 @@ En paleontolog er en forsker som undersøker hvordan livet på jorda var for mil
 - Å teste, feilsøke og forbedre en algoritme.
 - Å samarbeide om problemløsning.
 - Å forstå grunnleggende programmeringsprinsipper uten bruk av datamaskin.
+
+  
 I tillegg lærer du om hva en paleontolog er, hvilke verktøy paleontologer bruker, og hvordan de arbeider med å grave frem fossiler og andre spor etter fortidens liv.
 
 # Steg 1:  {.activity}
