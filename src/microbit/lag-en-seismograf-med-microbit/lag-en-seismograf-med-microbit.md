@@ -15,17 +15,12 @@ I denne oppgaven skal vi lære hvordan vi kan bruke den innebygde bevegelsessens
 
 **I denne oppgaven skal du lære:**
 
-- [ ] Å programmere akselerometeret til Micro:bit
-
-- [ ] Å hente inn og behandle data fra sensorer
-
-- [ ] Å bruke variabler, løkker og matematiske operatorer
-
-- [ ] Å bruke vilkår og grenseverdier
-
-- [ ] Å visualisere målinger i en graf
-
-- [ ] Å gjennomføre eksperimenter og tolke måleresultater
+- Å programmere akselerometeret til Micro:bit
+- Å hente inn og behandle data fra sensorer
+- Å bruke variabler, løkker og matematiske operatorer
+- Å bruke vilkår og grenseverdier
+- Å visualisere målinger i en graf
+- Å gjennomføre eksperimenter og tolke måleresultater
 
 # Steg 1: bli kjent med Micro:bitens akselerometer {.activity}
 
@@ -180,7 +175,7 @@ Dersom du har tilgang på V2 Micro:bit kan du utvide koden til å spille av en t
 
 Gratulerer, du har nå laget en forenklet versjon av en seismograf, som også fungerer som en jordskjelvalarm! Det er på tide å ta på seg forskerhatten og gjennomføre noen eksperimenter!
 
-- [ ] **Plasser Micro:biten på et bord og undersøk følgende:**
+**Plasser Micro:biten på et bord og undersøk følgende:**
 - [ ] Hva skjer med målingene når du banker med ulik styrke i bordplaten?
 - [ ] Har det noe å si hvor langt unna Micro:biten du banker?
 - [ ] Hva skjer med målingene dersom du plasserer Micro:biten på ulike underlag, for eksempel en bok eller en sammenbrettet genser?
