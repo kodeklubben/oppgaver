@@ -132,14 +132,17 @@ Revene skal komme løpende fra høyre side av skjermen, mot haren til venstre, o
 Trykk på Rev 1-figuren for å starte programmeringen av denne figuren. For at reven skal starte å løpe når vi starter spillet henter vi ut en når `grønt flagg klikkes`{.blockevents}-blokk. Og for at reven alltid skal løpe mot haren trenger vi en `gjenta for alltid`{.blockcontrol}-blokk.
 
 ![Bildebeskrivelse](./hare-11.png)
+
 Igjen skal vi bruke koordinatsystemet til å plassere reven på bakkenivå og så langt til høyre på skjermen som den kommer seg, ved å bruke `gå til x: 300 y: -130`{.blockmotion}. Dessverre klarer vi ikke plassere reven helt utenfor skjermen, så vi skal nå bruke en `utseendeblokk`{.blocklooks} som heter `skjul`{.blocklooks} for å gjemme figuren før den begynner å løpe. 
 
 ![Bildebeskrivelse](./hare-12.png)
 
 For at reven skal dukke opp igjen og starte ferden over skjermen, bruker vi utseendeblokken `vis`{.blocklooks} og bevegelsesblokken `gli () sekunder til x: () y().`{.blockmotion} Hvor fort reven løper styres av antall sekunder vi plasserer inni bevegelsesblokken, og i vårt eksempel bruker vi 2 sekunder. 
+
 ![Bildebeskrivelse](./hare-13.png)
 
 Vi animerer også reven vår på samme måte som vi animerte haren: 
+
 ![Bildebeskrivelse](./hare-14.png)
 
 ## Test selv! {.flag}
@@ -154,9 +157,11 @@ Hent ut en ny hvis`grønt flagg klikkes`{.blockevents}-blokk og legg den ved sid
 For at figurene skal kunne sanse at de kommer i kontakt med hverandre må vi bruke sanseblokken berører (). 
 
 Koden din vil nå se slik ut: 
+
 ![Bildebeskrivelse](./hare-15.png)
 
 For at spillet skal stoppe, bruker vi en ny `styringsblokk`{.blockcontrol} som heter stopp alle: 
+
 ![Bildebeskrivelse](./hare-16.png)
 
 ## Test Selv! {.flag}
@@ -189,6 +194,7 @@ For at spillet vårt skal bli litt vanskeligere, koder vi en ekstra rev.
 For å spare tid, kan vi kopiere kodene fra Rev 1 til Rev 2. Ved å ta tak i kodene i kodefeltet til Rev 1, og dra dem over til Rev 2. Når du holder kodene over figuren vil kanten rundt bli lilla, og du kan slippe. Da vil koden automatisk dukke opp i programmeringsfeltet til Rev 2. 
 
 Gjenta dette for alle kodene. 
+
 ![Bildebeskrivelse](./hare-20.png)
 
 ## Test selv! {.flag}
