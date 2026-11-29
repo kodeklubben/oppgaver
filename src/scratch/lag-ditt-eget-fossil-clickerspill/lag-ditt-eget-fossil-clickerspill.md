@@ -52,6 +52,7 @@ Vi starter med å programmere **Jordhaug 1** til å bli mindre når vi har klikk
 
 - [ ] For at figuren skal reagere på at vi klikker på den, må vi først hente ut en hendelsesblokk som heter `Når denne figuren klikkes`{.blockevents}. Den finnes i menyen under `Hendelser`{.blockevents}. Dra kodeblokken ut i programmeringsfeltet. 
 Deretter skal vi hente frem en `variabelblokk`{.blockdata} som skal hjelpe spillet vårt med å registrere hvor mange ganger vi klikker på jordhaugen, nemlig `endre (antall klikk) med 1`{.blockdata}.
+
 ![Bildebeskrivelse](./antall-klikk.png)
 
 ## Test prosjektet {.flag}
@@ -61,6 +62,7 @@ Test prosjektet! Hva skjer når du trykker på figuren Jordhaug 1 nå? Ser du at
 {.activity}
 
 - [ ] Hvis vi ikke legger til en egen kode som setter klikk-telleren vår tilbake til 0, blir det mye rot i tellingen! Vi finner frem en `hendelsesblokk`{.blockevents} som heter `Når (grønt flagg) klikkes`{.blockevents} og en variabelblokk som heter `sett antall klikk til 0`{.blockdata}.
+
 ![Bildebeskrivelse](./tilbake-til-null.png)
 
 
@@ -87,6 +89,7 @@ For at koden skal kunne sammenligne antall klikk med tallet 5, trenger vi også 
 ![Bildebeskrivelse](./antall-klikks.png)
 
 - [ ] Denne legger vi inni `operatorblokken`{.blockoperators}:
+
 ![Bildebeskrivelse](./hvis-operatorer.png)
 
 Nå har vi laget en kode som sier at “*Når jeg klikker på denne figuren, skal huskelappen min huske ett ekstra klikk, og hvis antall klikk er lik 5, så skal noe skje*”.
@@ -103,10 +106,12 @@ Det neste steget er å få jordhaugen til å bli et hakk mindre etter 5 klikk. D
 
 Målet med å grave i disse jordhaugene er at de skal bli mindre, og til slutt helt borte så vi kan se fossilene. Man må jobbe for å grave frem fossiler, derfor skal jordhaugene våre bli mindre minst tre ganger. 
 
-- [ ] For å gjøre dette enkelt kan vi kopiere hele`Hvis-koden`{.blockcontrol} og lime den på nytt: 
+- [ ] For å gjøre dette enkelt kan vi kopiere hele`Hvis-koden`{.blockcontrol} og lime den på nytt:
+
 ![Bildebeskrivelse](./kopier.png)
 
-- [ ] For hver ny `Hvis-kode`{.blockevents} vi utvider koden med, øker vi `antall klikk`{.blockdata}: 
+- [ ] For hver ny `Hvis-kode`{.blockevents} vi utvider koden med, øker vi `antall klikk`{.blockdata}:
+
 ![Bildebeskrivelse](./utvidet-kode.png)
 
 
@@ -148,7 +153,8 @@ Her velger vi lyden “`Win`{.blocksound}”
 # Steg 10: Kopier koden over til de andre jordhaugene og grav frem de fire andre fossilene! {.activity}
 Siden dette er et enkelt spill, hvor kodene er like for alle figurene kan vi enkelt bare dra kodene over til de andre figurene for å automatisk lage kopier. 
 - [ ] På dette skjermbildet ser du at vi drar koden over til figur-feltet og når figuren vi ønsker skal få samme kode får en **lilla kant rundt seg**, betyr det at vi kan slippe og koden kopieres automatisk:
-      ![Bildebeskrivelse](./kopier-kode.png)
+      
+![Bildebeskrivelse](./kopier-kode.png)
 
 Nå har vi et ferdig fossilspill! 
 
