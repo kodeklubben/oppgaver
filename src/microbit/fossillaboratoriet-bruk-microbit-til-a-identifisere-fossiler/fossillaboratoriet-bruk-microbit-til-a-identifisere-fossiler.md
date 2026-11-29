@@ -132,6 +132,7 @@ For å programmere `knapp B`{.microbitinput}, som vi skal bruke til å svare NEI
 - [ ] Vi endrer nå tallene til 1, 2 og 3, slik at Micro:biten kan se hvilke spørsmål vi svarer NEI på: 
 
 ![Bildebeskrivelse](./nei.png)
+
 **Det neste steget vil være å programmere hva som skjer når vi svarer NEI på spørsmål 1, 2 og 3.** 
 
 # Steg 7: PROGRAMMER KNAPP B (NEI) - DEL 2 - STILL SPØRSMÅL NUMMER 3 {.activity}
