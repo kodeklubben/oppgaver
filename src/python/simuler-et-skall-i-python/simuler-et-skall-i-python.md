@@ -3,7 +3,6 @@ title: Simuler et skall i Python!
 author: Nora Jeanett Tønnessen
 language: nb
 ---
-![Forstå hvordan naturen lager spiraler](./image-2.png)
 
 # Simuler et skall i Python! {.intro}
 
