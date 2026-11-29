@@ -16,11 +16,9 @@ Målet med oppgaven er å lage et interaktivt bilde fylt med dinosaurer, andre f
 Når dere er ferdige, kan dere vise frem prosjektet til de andre elevene i klasserommet, og lære masse nytt om livet på jorda for millioner av år siden.
 
 Følg denne lenken for å remikse prosjektet med figurene på bildet:
-**[Scratch](https://scratch.mit.edu/projects/1444866251)**
+**[Scratch](https://scratch.mit.edu/projects/editor)**
 
-**[lenkebeskrivelse](https://snl.no/dinosaurer)** - **Forslag til hvor elevene kan hente fakta til denne oppgaven.**
-
-
+Trenger du mer informasjon? Les om dinosaurer i **[Store norske leksikon](https://snl.no/dinosaurer).**
 
 **Dette lærer du i oppgaven:**
 - Å bruke og tilpasse figurer og bakgrunner i Scratch.
@@ -52,13 +50,13 @@ Nå skal vi åpne landskapet vårt fra fortiden.
 
 ## Sjekkliste {.check}
 
-- [ ] Åpne denne lenken: **[lenkebeskrivelse](https://scratch.mit.edu/projects/1444866251)**
+- [ ] Åpne denne lenken: **[Scratch](https://scratch.mit.edu/projects)**
 
 - [ ] Her finner dere et Scratch-prosjekt dere skal bruke til oppgaven.
 
 - [ ] Vi har laget en bakgrunn og flere figurer som dere kan velge å bruke, men dere kan også tegne egne eller finne flere figurer i figur-biblioteket. Dere kan også laste opp en egen bakgrunn hvis dere vil bruke et annet bilde.
 
-![Bildebeskrivelse](./plakat-1.png)
+![Bildebeskrivelse](./oversiktsbilde.png)
 
 
 # Steg 3: Velg skapningene dine  {.activity}
@@ -76,7 +74,7 @@ Nå skal vi fylle verdenen vår med dinosaurer og andre skapninger fra fortiden!
 - [ ] Du kan gjøre figurene større eller mindre ved å endre tallet bak størrelse.
 
 
-![Bildebeskrivelse](./plakat-2.png)
+![Bildebeskrivelse](./størrelse.png)
 
 - [ ] Gjenta prosessen så mange ganger du vil, og fyll opp verdenen din med spennende skapninger og spor fra fortiden.
 
@@ -94,7 +92,7 @@ Nå skal vi programmere figurene slik at de kan fortelle oss spennende fakta. Di
 - [ ] Bestem hvor mange sekunder figuren skal snakke. I vårt eksempel har vi brukt 5 sekunder.
 - [ ] Gå videre til neste figur og gjenta stegene.
 
-![Bildebeskrivelse](./plakat-3-2.png)
+![Bildebeskrivelse](./denneKlikkes.png)
 
 
 En T. rex kan for eksempel si:
