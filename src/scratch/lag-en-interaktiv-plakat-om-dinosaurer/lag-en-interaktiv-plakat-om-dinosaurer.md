@@ -16,7 +16,7 @@ Målet med oppgaven er å lage et interaktivt bilde fylt med dinosaurer, andre f
 Når dere er ferdige, kan dere vise frem prosjektet til de andre elevene i klasserommet, og lære masse nytt om livet på jorda for millioner av år siden.
 
 Følg denne lenken for å remikse prosjektet med figurene på bildet:
-**[Scratch](https://scratch.mit.edu/projects/editor)**
+**[Scratch](https://scratch.mit.edu/projects/1444866251)**
 
 Trenger du mer informasjon? Les om dinosaurer i **[Store norske leksikon](https://snl.no/dinosaurer).**
 
@@ -50,7 +50,7 @@ Nå skal vi åpne landskapet vårt fra fortiden.
 
 ## Sjekkliste {.check}
 
-- [ ] Åpne denne lenken: **[Scratch](https://scratch.mit.edu/projects)**
+- [ ] Åpne denne lenken: **[Scratch](https://scratch.mit.edu/projects/1444858581)**
 
 - [ ] Her finner dere et Scratch-prosjekt dere skal bruke til oppgaven.
 
