@@ -37,7 +37,7 @@ Gjennom millioner av år har rovdyrene og byttedyrene utviklet egenskaper som hj
 
 Vi har laget et prosjekt dere skal remikse for å lage spillet. Prosjektet inneholder bakgrunnen og figurene i spillet. 
 
-Trykk på lenken her for å komme inn på nettsiden **[Scratch](https://scratch.mit.edu)**
+Trykk på lenken her for å komme inn på nettsiden **[Scratch](https://scratch.mit.edu/projects/1444858581)**
 
 
 # Steg 2: Få haren til å løpe  {.activity}
